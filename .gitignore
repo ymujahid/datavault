@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+
+/vendor/
+/composer.phar
+
+/storage/uploads/*
+!/storage/uploads/.gitkeep
+
+/php.ini
+
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
