@@ -9,7 +9,7 @@ render_header('Plans');
 <section class="page-heading">
   <div>
     <!-- <p class="eyebrow">Subscriber home</p> -->
-    <h1>All Plans: Choose a plan to get started</h1>
+    <h1>All Plans: Choose a plan today</h1>
   </div>
   <a class="button-link" href="files.php">View files</a>
 </section>
