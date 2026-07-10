@@ -137,7 +137,7 @@ The default view is the sign-in form. The create-account and forgot-password for
    For local testing, use the Stripe CLI to forward events:
 
    ```bash
-   stripe listen --forward-to localhost/datavault/webhook.php
+   stripe listen --forward-to http://localhost/datavault/webhook.php
    ```
 
 3. Add the webhook signing secret to `.env`:
