@@ -1,3 +1,4 @@
+![DataVault Preview](datavault.png)
 # DataVault
 
 DataVault is a PHP/MySQL subscription portal for monthly city data files. Users create an account, subscribe to city/type data plans through Stripe Checkout, and only see downloadable files that match their active subscriptions. Admins can upload monthly files, delete uploads, view customers, and review recurring revenue.
